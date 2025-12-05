@@ -1,0 +1,23 @@
+{
+  "name": "figma-umbraco-bridge",
+  "version": "0.1.0",
+  "description": "Bridge between Figma and Umbraco to pull assets from Figma directly into your Umbraco project",
+  "main": "index.js",
+  "bin": {
+    "figma-umbraco-bridge": "pull-figma-assets.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "figma",
+    "umbraco",
+    "bridge"
+  ],
+  "author": "Albin Brengesjö",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.0",
+    "node-fetch": "^2.7.0"
+  }
+}
